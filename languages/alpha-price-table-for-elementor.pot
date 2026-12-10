@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-10T09:39:57+00:00\n"
-"Project-Id-Version: Alpha Price Table For Elementor 1.3.1\n"
+"POT-Creation-Date: 2026-12-10T10:37:15+00:00\n"
+"Project-Id-Version: Alpha Price Table For Elementor 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/alpha-price-table-for-elementor\n"
 "X-Domain: alpha-price-table-for-elementor\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -74,7 +74,7 @@ msgid "Alpha Price Table"
 msgstr ""
 
 #: includes/class-alpha-price-table-widget.php:90
-#: includes/class-alpha-price-table-widget.php:299
+#: includes/class-alpha-price-table-widget.php:298
 msgid "Header"
 msgstr ""
 
@@ -85,7 +85,7 @@ msgid "Check this widget demo %1$shere%2$s."
 msgstr ""
 
 #: includes/class-alpha-price-table-widget.php:111
-#: includes/class-alpha-price-table-widget.php:335
+#: includes/class-alpha-price-table-widget.php:334
 msgid "Title"
 msgstr ""
 
@@ -122,7 +122,7 @@ msgid "Heading Tag"
 msgstr ""
 
 #: includes/class-alpha-price-table-widget.php:174
-#: includes/class-alpha-price-table-widget.php:399
+#: includes/class-alpha-price-table-widget.php:398
 msgid "Features"
 msgstr ""
 
@@ -167,7 +167,7 @@ msgid "List Item #3"
 msgstr ""
 
 #: includes/class-alpha-price-table-widget.php:265
-#: includes/class-alpha-price-table-widget.php:491
+#: includes/class-alpha-price-table-widget.php:490
 msgid "Footer"
 msgstr ""
 
@@ -187,109 +187,105 @@ msgstr ""
 msgid "https://your-link.com"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:284
-msgid "The button appears when its text and link are set."
-msgstr ""
-
-#: includes/class-alpha-price-table-widget.php:308
-#: includes/class-alpha-price-table-widget.php:408
-#: includes/class-alpha-price-table-widget.php:500
-#: includes/class-alpha-price-table-widget.php:595
-#: includes/class-alpha-price-table-widget.php:681
+#: includes/class-alpha-price-table-widget.php:307
+#: includes/class-alpha-price-table-widget.php:407
+#: includes/class-alpha-price-table-widget.php:499
+#: includes/class-alpha-price-table-widget.php:594
+#: includes/class-alpha-price-table-widget.php:680
 msgid "Background Color"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:323
-#: includes/class-alpha-price-table-widget.php:420
-#: includes/class-alpha-price-table-widget.php:511
+#: includes/class-alpha-price-table-widget.php:322
+#: includes/class-alpha-price-table-widget.php:419
+#: includes/class-alpha-price-table-widget.php:510
 msgid "Padding"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:344
-#: includes/class-alpha-price-table-widget.php:375
-#: includes/class-alpha-price-table-widget.php:446
+#: includes/class-alpha-price-table-widget.php:343
+#: includes/class-alpha-price-table-widget.php:374
+#: includes/class-alpha-price-table-widget.php:445
 msgid "Color"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:366
+#: includes/class-alpha-price-table-widget.php:365
 msgid "Sub Title"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:472
+#: includes/class-alpha-price-table-widget.php:471
 msgid "Width"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:523
+#: includes/class-alpha-price-table-widget.php:522
 msgid "Button"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:535
+#: includes/class-alpha-price-table-widget.php:534
 msgid "Size"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:539
+#: includes/class-alpha-price-table-widget.php:538
 msgid "Extra Small"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:540
+#: includes/class-alpha-price-table-widget.php:539
 msgid "Small"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:541
+#: includes/class-alpha-price-table-widget.php:540
 msgid "Medium"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:542
+#: includes/class-alpha-price-table-widget.php:541
 msgid "Large"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:543
+#: includes/class-alpha-price-table-widget.php:542
 msgid "Extra Large"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:556
+#: includes/class-alpha-price-table-widget.php:555
 msgid "Normal"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:566
-#: includes/class-alpha-price-table-widget.php:667
+#: includes/class-alpha-price-table-widget.php:565
+#: includes/class-alpha-price-table-widget.php:666
 msgid "Text Color"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:625
-#: includes/class-alpha-price-table-widget.php:744
+#: includes/class-alpha-price-table-widget.php:624
+#: includes/class-alpha-price-table-widget.php:743
 msgid "Border Radius"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:640
+#: includes/class-alpha-price-table-widget.php:639
 msgid "Text Padding"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:657
+#: includes/class-alpha-price-table-widget.php:656
 msgid "Hover"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:695
+#: includes/class-alpha-price-table-widget.php:694
 msgid "Border Color"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:709
+#: includes/class-alpha-price-table-widget.php:708
 msgid "Animation"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:726
+#: includes/class-alpha-price-table-widget.php:725
 msgid "Table"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:764
+#: includes/class-alpha-price-table-widget.php:763
 msgid "Overflow"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:768
+#: includes/class-alpha-price-table-widget.php:767
 msgid "Hidden"
 msgstr ""
 
-#: includes/class-alpha-price-table-widget.php:769
+#: includes/class-alpha-price-table-widget.php:768
 msgid "Visible"
 msgstr ""
 
