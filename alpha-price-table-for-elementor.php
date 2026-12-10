@@ -3,7 +3,7 @@
  * Plugin Name: Alpha Price Table For Elementor
  * Plugin URI:  https://ali-ali.org/
  * Description: Premium Price Table for WordPress.
- * Version:     1.3.1
+ * Version:     1.3.2
  * Author:      Ali Ali
  * Author URI:  https://github.com/Ali7Ali
  * Text Domain: alpha-price-table-for-elementor
@@ -69,7 +69,7 @@ if ( defined( 'ALPHAPRICETABLE_PLUGIN_FILE' ) && realpath( (string) ALPHAPRICETA
 	return;
 }
 
-define( 'ALPHAPRICETABLE_VERSION', '1.3.1' );
+define( 'ALPHAPRICETABLE_VERSION', '1.3.2' );
 define( 'ALPHAPRICETABLE_PLUGIN_FILE', __FILE__ );
 define( 'ALPHAPRICETABLE_PLUGIN_URL', plugin_dir_url( ALPHAPRICETABLE_PLUGIN_FILE ) );
 define( 'ALPHAPRICETABLE_PLUGIN_PATH', plugin_dir_path( ALPHAPRICETABLE_PLUGIN_FILE ) );
