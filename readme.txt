@@ -5,7 +5,7 @@ Tags: price-table, price, elementor, comparison, table
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -60,6 +60,9 @@ For community support, visit the WordPress.org forums. For efficient issue resol
 - Compatibility for WP 6.8
 
 == Changelog ==
+
+= 1.3.2 =
+* Restore pricing table buttons and footers for existing tables with empty or placeholder links.
 
 = 1.3.1 =
 * Show the price table button only when it has a destination.

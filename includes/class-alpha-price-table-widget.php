@@ -281,9 +281,8 @@ class Alpha_Price_Table_Widget extends Widget_Base {
 				'label'       => esc_html__( 'Link', 'alpha-price-table-for-elementor' ),
 				'type'        => Controls_Manager::URL,
 				'placeholder' => esc_html__( 'https://your-link.com', 'alpha-price-table-for-elementor' ),
-				'description' => esc_html__( 'The button appears when its text and link are set.', 'alpha-price-table-for-elementor' ),
 				'default'     => array(
-					'url' => '',
+					'url' => '#',
 				),
 				'dynamic'     => array(
 					'active' => true,
@@ -786,8 +785,6 @@ class Alpha_Price_Table_Widget extends Widget_Base {
 		?>
 		<#
 		var buttonSize = settings.button_size || 'md';
-		var buttonUrl = settings.link && settings.link.url ? settings.link.url.trim() : '';
-		var hasButton = settings.button_text && settings.button_text.trim() && buttonUrl && '#' !== buttonUrl;
 
 		view.addRenderAttribute( 'heading', 'class', 'elementor-price-table__heading' );
 		view.addRenderAttribute( 'sub_heading', 'class', 'elementor-price-table__subheading' );
@@ -841,16 +838,18 @@ class Alpha_Price_Table_Widget extends Widget_Base {
 				</ul>
 			<# } #>
 
-			<# if ( hasButton || settings.footer_additional_info ) { #>
+			<# if ( settings.button_text || settings.footer_additional_info ) { #>
 				<div class="elementor-price-table__footer">
-					<# if ( hasButton ) { #>
+					<# if ( settings.button_text ) { #>
 						<#
 						var buttonClasses = 'elementor-price-table__button elementor-button cta-bt elementor-size-' + buttonSize;
 						if ( settings.button_hover_animation ) {
 							buttonClasses += ' elementor-animation-' + settings.button_hover_animation;
 						}
 						view.addRenderAttribute( 'button_text', 'class', buttonClasses );
-						view.addRenderAttribute( 'button_text', 'href', buttonUrl );
+						if ( settings.link && settings.link.url ) {
+							view.addRenderAttribute( 'button_text', 'href', settings.link.url );
+						}
 						view.addInlineEditingAttributes( 'button_text' );
 						#>
 						<a {{{ view.getRenderAttributeString( 'button_text' ) }}}>{{{ settings.button_text }}}</a>
@@ -870,9 +869,7 @@ class Alpha_Price_Table_Widget extends Widget_Base {
 	 * @return void
 	 */
 	protected function render() {
-		$settings   = $this->get_settings_for_display();
-		$button_url = esc_url( trim( $settings['link']['url'] ?? '' ) );
-		$has_button = '' !== trim( $settings['button_text'] ?? '' ) && '' !== $button_url && '#' !== $button_url;
+		$settings = $this->get_settings_for_display();
 
 		// Escape button size.
 		$button_size = isset( $settings['button_size'] ) ? esc_attr( $settings['button_size'] ) : 'md';
@@ -888,7 +885,7 @@ class Alpha_Price_Table_Widget extends Widget_Base {
 			)
 		);
 
-		if ( $has_button ) {
+		if ( ! empty( $settings['link']['url'] ) ) {
 			$this->add_link_attributes( 'button_text', $settings['link'] );
 
 			// Harden external links for security.
@@ -987,9 +984,9 @@ class Alpha_Price_Table_Widget extends Widget_Base {
 				</ul>
 			<?php endif; ?>
 
-			<?php if ( $has_button || ! empty( $settings['footer_additional_info'] ) ) : ?>
+			<?php if ( ! empty( $settings['button_text'] ) || ! empty( $settings['footer_additional_info'] ) ) : ?>
 				<div class="elementor-price-table__footer">
-					<?php if ( $has_button ) : ?>
+					<?php if ( ! empty( $settings['button_text'] ) ) : ?>
 						<a <?php echo wp_kses_post( $this->get_render_attribute_string( 'button_text' ) ); ?>>
 							<?php echo esc_html( $settings['button_text'] ); ?>
 						</a>
